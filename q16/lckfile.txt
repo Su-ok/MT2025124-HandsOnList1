@@ -1,0 +1,1 @@
+Lockfile testing whether lockable or not.
